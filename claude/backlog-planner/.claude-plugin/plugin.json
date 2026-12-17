@@ -1,0 +1,12 @@
+{
+  "name": "backlog-planner",
+  "description": "Plan your tickets that are in progress or in review, and get help with each step until those columns are empty",
+  "version": "1.0.0",
+  "author": {
+    "name": "Chris"
+  },
+  "homepage": "https://github.com/codechriscode/4humans",
+  "repository": "https://github.com/codechriscode/4humans",
+  "license": "MIT",
+  "keywords": ["backlog", "tickets", "pull-requests", "planning"]
+}
