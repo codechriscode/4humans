@@ -75,6 +75,18 @@
         "pull-requests",
         "planning"
       ]
+    },
+    {
+      "name": "restore-sessions",
+      "source": "./claude/restore-sessions",
+      "description": "Save every open Claude Code session before a restart and reopen all of them after it, each in its own terminal tab",
+      "category": "productivity",
+      "keywords": [
+        "sessions",
+        "resume",
+        "restart",
+        "subagents"
+      ]
     }
   ]
 }

@@ -13,6 +13,7 @@ The anti-meat-proxy skill set. Everything you need to be productive, continue to
 | [nickname](claude/nickname/skills/nickname/SKILL.md) | Stay oriented in long sessions. Every commit SHA, ticket key or PR number in prose gets a short nickname that says what it is and where it came from, and the nickname stays the same for the whole conversation. | ✅ | — | — |
 | [skill-recording](claude/skill-recording/skills/skill-recording/SKILL.md) | Do a long process once, and make the second time better. Records the goal, tools, setup, caveats and your decisions in one short file while you work, then turns them into a skill that you review. You decide and understand each step. | ✅ | — | — |
 | [backlog-planner](claude/backlog-planner/skills/backlog-planner/SKILL.md) | Empty your in-progress and in-review columns. One table by theme with the real state of each ticket and PR, a recommended order, and help with each step. You approve every merge, message and ticket change. | ✅ | — | — |
+| [restore-sessions](claude/restore-sessions/skills/restore-sessions/SKILL.md) | Restart your machine without losing your place. Saves every open Claude Code session before the restart and reopens all of them after it, each in its own terminal tab. You see the list before you restart. | ✅ | — | — |
 
 ## Install — Claude Code
 
@@ -26,6 +27,7 @@ claude plugin install polyglot@4humans
 claude plugin install nickname@4humans
 claude plugin install skill-recording@4humans
 claude plugin install backlog-planner@4humans
+claude plugin install restore-sessions@4humans
 ```
 
 Or from inside a session:

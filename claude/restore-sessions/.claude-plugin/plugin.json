@@ -1,0 +1,12 @@
+{
+  "name": "restore-sessions",
+  "description": "Save every open Claude Code session on this machine before a restart, and reopen all of them after it, each in its own terminal tab",
+  "version": "1.0.0",
+  "author": {
+    "name": "Chris"
+  },
+  "homepage": "https://github.com/codechriscode/4humans",
+  "repository": "https://github.com/codechriscode/4humans",
+  "license": "MIT",
+  "keywords": ["sessions", "resume", "restart", "subagents"]
+}
