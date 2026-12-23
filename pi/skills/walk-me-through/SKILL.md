@@ -124,6 +124,7 @@ Rules:
 - One idea per bullet. No metaphors. No filler intros or summaries.
 - Show code only when a 1-5 line excerpt says more than a sentence.
 - Teach decisions and trade-offs, not a list of file contents.
+- **ELI10 (explain like I am 10):** when the learner asks for one, tell a short and simple story. After each simple term, put the real name of the entity, table, model or module in parentheses. Example: "the notebook (`orders` table, `Order` model)". Check each name in the code first.
 
 ## Between turns
 
