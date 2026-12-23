@@ -118,6 +118,8 @@ Rules:
 - One idea per bullet. No metaphors. No filler intros or summaries.
 - Show code only when a 1-5 line excerpt says more than a sentence.
 - Teach decisions and trade-offs, not a list of file contents.
+- **Name the source of each field, inline:** write where the field is stored and where its value comes from, in the same line. Use the path to show a key inside a JSON column. Example: "`orders`: `metadata.carrier_id` = `carrierId` of the webhook payload". Do not add a table or a list of sources for this.
+- **Fix only what the learner points at:** when the learner asks to redo one item, send that item again at the same size or shorter. Do not expand it, and do not rewrite the other items.
 - **ELI10 (explain like I am 10):** when the learner asks for one, tell a short and simple story. After each simple term, put the real name of the entity, table, model or module in parentheses. Example: "the notebook (`orders` table, `Order` model)". Check each name in the code first.
 
 ## Between turns
@@ -131,6 +133,7 @@ Rules:
 One AskUserQuestion call with 3 or 4 questions about the turn just taught.
 
 - Each question has 3 or 4 options. Exactly one is correct.
+- **Only taught content:** before each quiz, check that the text already shown to the learner has every fact needed to pick the correct option and to reject each wrong one. The same rule applies to the **Predict** question. If a fact is missing, teach it first or drop the question.
 - **Shuffle:** put the correct option at a different position in each question. Across one quiz, do not use the same position for all questions. Never add "(Recommended)" or any hint to an option.
 - **Distractors** are plausible: real misconceptions, the behavior of a similar code path, the rule before a change. All options have about the same length and form.
 - **Bloom:** Turn 1 quiz tests understanding. Later quizzes test application ("given this record, what happens?") and analysis ("which change breaks X?").

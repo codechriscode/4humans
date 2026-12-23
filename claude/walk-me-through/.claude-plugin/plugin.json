@@ -1,7 +1,7 @@
 {
   "name": "walk-me-through",
   "description": "Teach a senior developer one subject in 3-5 short turns, with a quiz before each new turn and pickable teaching frameworks",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": {
     "name": "Chris"
   },
