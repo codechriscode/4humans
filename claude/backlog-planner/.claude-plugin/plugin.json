@@ -1,7 +1,7 @@
 {
   "name": "backlog-planner",
   "description": "Plan your tickets that are in progress or in review, and get help with each step until those columns are empty",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Chris"
   },

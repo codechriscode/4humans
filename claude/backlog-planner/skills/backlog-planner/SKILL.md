@@ -36,7 +36,7 @@ Find these facts in the first run. Save them in a personal or private copy of th
 
 1. **Inventory.** Tickets, then the PRs of each one, then the state of each PR, then worktrees and notes. For a ticket with no PR, read its description and comments.
 2. **Plan.** Show one table. Columns: #, Theme, Item, Column, PR, Next step, Depends on. Keep one theme together and sort by the distance to done. Keep the same # for an item in the whole session. Then recommend where to start. Default: finish what is near done, because the list gets shorter fast. Name the high-priority tickets that wait because of this.
-3. **Work.** Take one ticket, or a group with the same theme and repo. With several agents, give each PR to one agent only, and ask each one for the facts that the next run needs.
+3. **Work.** Take one ticket, or a group with the same theme and repo. With several agents, give each PR to one agent only, and ask each one for the facts that the next run needs. A ticket agent owns its items only until the merge, and its "Current state" table stops there. After the merge, the agent of the next step (for example a release agent) owns the deploy and the checks in production.
 4. **Close.** After a merge and the user's yes, move the ticket to its next column. Check if the change is in production before you say so.
 5. **Update.** When an item changes, get the states again and show the full table, not only the changed row. At the end, compare the columns at the start and now, and list what depends on the user, on other people and on time.
 
